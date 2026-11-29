@@ -78,4 +78,3 @@ docker-compose.override.yml
 Thumbs.db
 *.swp
 .AppleDouble
-config.bat
